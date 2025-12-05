@@ -1,0 +1,7 @@
+spring:
+  kafka:
+    bootstrap-servers: grp-main-kafka-bootstrap.kafka-main.svc.cluster.local:9093
+    properties:
+      ssl:
+        truststore:
+          password: s_trust_pass

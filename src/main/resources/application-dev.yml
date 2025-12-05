@@ -1,0 +1,7 @@
+spring:
+  kafka:
+    bootstrap-servers: w4.typhoon.fun:9094
+    properties:
+      ssl:
+        truststore:
+          password: s_trust_pass
