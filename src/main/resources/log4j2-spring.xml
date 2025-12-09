@@ -7,7 +7,7 @@
     <Appenders>
         <Kafka name="KAFKA" topic="log-r2db-api">
             <PatternLayout>
-                <Pattern>%d{ISO8601} %-5p [$${k8s:podName:-}:%t] %c{1.}.%M:%L - %m%n</Pattern>
+                <Pattern>%d{ISO8601} %-5p [${hostName}:%t] %c{1.}.%M:%L - %m%n</Pattern>
             </PatternLayout>
             <Property name="bootstrap.servers">${kafkaServer}</Property>
             <Property name="security.protocol">SSL</Property>
@@ -20,7 +20,7 @@
 
         <!-- Optional: Console Appender for local logging -->
         <Console name="CONSOLE" target="SYSTEM_OUT">
-            <PatternLayout pattern="%d{ISO8601} %-5p [$${k8s:podName:-}:%t] %c{1.}.%M:%L - %m%n"/>
+            <PatternLayout pattern="%d{ISO8601} %-5p [${hostName}:%t] %c{1.}.%M:%L - %m%n"/>
         </Console>
     </Appenders>
     <Loggers>
